@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://diegobp1924.github.io/amazon-listing-board-game/sitemap.xml
